@@ -1,0 +1,54 @@
+=== Режим: corp ===
+ЗВІТ
+Назва: Навчальний звіт
+Зміст: Опрацьовано 10 тестових замовлень.
+
+РАХУНОК
+Номер: DEMO-001
+Сума: 1200.00 грн
+
+ДОГОВІР
+Номер: DEMO-002
+Предмет: Демонстраційна послуга
+
+Створення заблоковано: тип 'unknown' не у білому списку.
+
+=== Режим: shadow ===
+{
+  "document_type": "report",
+  "data": {
+    "title": "Навчальний звіт",
+    "body": "Опрацьовано 10 тестових замовлень."
+  },
+  "service_metadata": {
+    "mode": "shadow",
+    "format_version": 1
+  }
+}
+
+{
+  "document_type": "invoice",
+  "data": {
+    "number": "DEMO-001",
+    "amount": 1200.0,
+    "currency": "UAH"
+  },
+  "service_metadata": {
+    "mode": "shadow",
+    "format_version": 1
+  }
+}
+
+{
+  "document_type": "contract",
+  "data": {
+    "number": "DEMO-002",
+    "subject": "Демонстраційна послуга"
+  },
+  "service_metadata": {
+    "mode": "shadow",
+    "format_version": 1
+  }
+}
+
+Створення заблоковано: тип 'unknown' не у білому списку.

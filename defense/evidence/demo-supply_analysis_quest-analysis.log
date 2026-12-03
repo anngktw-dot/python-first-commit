@@ -1,0 +1,15 @@
+supplier category  quantity  price_per_unit       date  total_price
+ImmuniCo  Vaccine        70             8.5 2024-06-08        595.0
+ImmuniCo  Vaccine        60             9.0 2024-05-22        540.0
+VitaPlus  Vitamin       350             1.5 2024-05-18        525.0
+Звіт про постачання
+Середня ціна: 4.52
+Медіана кількості: 100.00
+Стандартне відхилення ціни (ddof=0): 2.95
+Постачальник з найбільшою загальною вартістю: BioPharm (1336.00)
+Дефіцитні поставки: low_supply.csv
+Кількість за категоріями:
+Antibiotic: 595
+Vaccine: 225
+Vitamin: 1240
+
